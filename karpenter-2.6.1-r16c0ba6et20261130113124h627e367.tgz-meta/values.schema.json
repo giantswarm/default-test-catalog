@@ -1,0 +1,44 @@
+{
+    "$schema": "http://json-schema.org/schema#",
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+        "upstream": {
+            "type": "object",
+            "additionalProperties": true
+        },
+        "kyverno": {
+            "type": "object",
+            "additionalProperties": true
+        },
+        "podLogs": {
+            "type": "object",
+            "additionalProperties": true
+        },
+        "ciliumNetworkPolicy": {
+            "type": "object",
+            "properties": {
+                "enabled": {
+                    "type": "boolean",
+                    "description": "Render a CiliumNetworkPolicy. When false, a plain NetworkPolicy is rendered instead."
+                },
+                "egress": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                    },
+                    "description": "Replaces the default CiliumNetworkPolicy egress rules when set."
+                },
+                "ingress": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "additionalProperties": true
+                    },
+                    "description": "Replaces the default CiliumNetworkPolicy ingress rules when set."
+                }
+            }
+        }
+    }
+}
