@@ -42846,6 +42846,44 @@ entries:
           url: https://github.com/kubescape/helm-charts
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-test-catalog/kubescape-0.4.2-r5aa25357t20270101014622h2d1c67a.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kubescape-app/refs/tags/v0.4.2-r5aa25357t20270101014622h2d1c67a/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/kubescape-app/refs/tags/v0.4.2-r5aa25357t20270101014622h2d1c67a/helm/kubescape/values.schema.json
+    apiVersion: v2
+    appVersion: 0.4.2-r5aa25357t20270101014622h2d1c67a
+    created: "2027-01-01T01:46:49.662597146Z"
+    dependencies:
+    - condition: exceptions.enabled
+      name: exceptions
+      repository: ""
+      version: 0.0.0
+    - name: dependency_chart
+      repository: ""
+      version: 0.0.0
+    - name: kubescape-operator
+      repository: ""
+      version: 1.43.0
+    description: This chart contains the kubescape operator chart and custom Giant
+      Swarm resources.
+    digest: ae572072ea215d4f21664c421dd0cd0377b86403ca27ccc1d2d91b9ef7b3020f
+    home: https://github.com/giantswarm/kubescape-app
+    icon: https://s.giantswarm.io/app-icons/kubescape/1/color.svg
+    name: kubescape
+    sources:
+    - https://github.com/kubescape/helm-charts
+    urls:
+    - https://giantswarm.github.io/default-test-catalog/kubescape-0.4.2-r5aa25357t20270101014622h2d1c67a.tgz
+    version: 0.4.2-r5aa25357t20270101014622h2d1c67a
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/kubescape-app/issues
+        - name: Upstream project
+          url: https://github.com/kubescape/helm-charts
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-test-catalog/kubescape-0.4.2-r4c02ffect20261224215649haed01d7.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kubescape-app/refs/tags/v0.4.2-r4c02ffect20261224215649haed01d7/README.md
       io.giantswarm.application.team: shield
@@ -60144,4 +60182,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-test-catalog/vsphere-csi-driver-3.5.1-r16c0ba6et20261202111207hc03b2bb.tgz
     version: 3.5.1-r16c0ba6et20261202111207hc03b2bb
-generated: "2027-01-01T01:42:05.739553368Z"
+generated: "2027-01-01T01:46:49.650739628Z"
