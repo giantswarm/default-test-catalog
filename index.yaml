@@ -29726,6 +29726,47 @@ entries:
       io.giantswarm.application.audience: all
       io.giantswarm.application.logo: https://s.giantswarm.io/app-icons/falco/2/logo_dark.svg
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-test-catalog/falco-0.15.1-r5aa25357t20270101022318h6959c0a.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/falco-app/refs/tags/v0.15.1-r5aa25357t20270101022318h6959c0a/README.md
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/falco-app/refs/tags/v0.15.1-r5aa25357t20270101022318h6959c0a/helm/falco/values.schema.json
+    apiVersion: v2
+    appVersion: 0.15.1-r5aa25357t20270101022318h6959c0a
+    created: "2027-01-01T02:23:35.088487323Z"
+    dependencies:
+    - condition: falco.enabled
+      name: falco
+      repository: ""
+      version: 9.2.2
+    - condition: falcosidekick.enabled
+      name: falcosidekick
+      repository: ""
+      version: 0.14.1
+    - condition: k8s-metacollector.enabled
+      name: k8s-metacollector
+      repository: ""
+      version: 0.3.3
+    description: A Helm chart for falco
+    digest: 1bc29114121d7d508bafa5c19db79e88823d65247e0f555392ef4ec21936c8cb
+    home: https://github.com/giantswarm/falco-app
+    icon: https://s.giantswarm.io/app-icons/falco/2/icon_dark.svg
+    maintainers:
+    - name: Giant Swarm applications team
+      url: https://github.com/giantswarm/falco-app
+    name: falco
+    sources:
+    - https://github.com/giantswarm/falco-app
+    urls:
+    - https://giantswarm.github.io/default-test-catalog/falco-0.15.1-r5aa25357t20270101022318h6959c0a.tgz
+    version: 0.15.1-r5aa25357t20270101022318h6959c0a
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/falco-app/issues
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.logo: https://s.giantswarm.io/app-icons/falco/2/logo_dark.svg
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-test-catalog/falco-0.15.1-r5aa25357t20261214224649h8d6a4d8.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/falco-app/refs/tags/v0.15.1-r5aa25357t20261214224649h8d6a4d8/README.md
       io.giantswarm.application.team: shield
@@ -60514,4 +60555,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-test-catalog/vsphere-csi-driver-3.5.1-r16c0ba6et20261202111207hc03b2bb.tgz
     version: 3.5.1-r16c0ba6et20261202111207hc03b2bb
-generated: "2027-01-01T02:17:59.462629077Z"
+generated: "2027-01-01T02:23:35.071753466Z"
