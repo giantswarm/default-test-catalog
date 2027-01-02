@@ -46089,6 +46089,50 @@ entries:
       config.giantswarm.io/version: 1.x.x
       io.giantswarm.application.audience: all
       io.giantswarm.application.managed: "true"
+      io.giantswarm.application.metadata: https://giantswarm.github.io/default-test-catalog/kyverno-0.26.5-r5aa25357t20270102104548h57fe7ee.tgz-meta/main.yaml
+      io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kyverno-app/refs/tags/v0.26.5-r5aa25357t20270102104548h57fe7ee/README.md
+      io.giantswarm.application.restrictions.cluster-singleton: "true"
+      io.giantswarm.application.team: shield
+      io.giantswarm.application.values-schema: https://raw.githubusercontent.com/giantswarm/kyverno-app/refs/tags/v0.26.5-r5aa25357t20270102104548h57fe7ee/helm/kyverno/values.schema.json
+    apiVersion: v2
+    appVersion: 0.26.5-r5aa25357t20270102104548h57fe7ee
+    created: "2027-01-02T10:46:16.181177763Z"
+    dependencies:
+    - name: policy-reporter
+      repository: ""
+      version: 3.11.2
+    - name: kyverno
+      repository: ""
+      version: 3.9.2
+    description: 'Kyverno is a policy engine designed for Kubernetes. It can validate,
+      mutate, and generate configurations using admission controls and background
+      scans. Kyverno policies are Kubernetes resources and do not require learning
+      a new language. '
+    digest: 41a06370edcf91311f6e47c880c68ae6f63daa040113831b86fca4e7967d44f3
+    home: https://github.com/giantswarm/kyverno-app
+    icon: https://s.giantswarm.io/app-icons/kyverno/1/light.svg
+    keywords:
+    - kubernetes
+    - policy-agent
+    - validating-webhook
+    - admission-controller
+    name: kyverno
+    sources:
+    - https://github.com/kyverno/kyverno
+    type: application
+    urls:
+    - https://giantswarm.github.io/default-test-catalog/kyverno-0.26.5-r5aa25357t20270102104548h57fe7ee.tgz
+    version: 0.26.5-r5aa25357t20270102104548h57fe7ee
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Support
+          url: https://github.com/giantswarm/kyverno-app/issues
+        - name: Upstream project
+          url: https://github.com/kyverno/kyverno
+      config.giantswarm.io/version: 1.x.x
+      io.giantswarm.application.audience: all
+      io.giantswarm.application.managed: "true"
       io.giantswarm.application.metadata: https://giantswarm.github.io/default-test-catalog/kyverno-0.26.5-r5aa25357t20270101015428hffbd928.tgz-meta/main.yaml
       io.giantswarm.application.readme: https://raw.githubusercontent.com/giantswarm/kyverno-app/refs/tags/v0.26.5-r5aa25357t20270101015428hffbd928/README.md
       io.giantswarm.application.restrictions.cluster-singleton: "true"
@@ -63453,4 +63497,4 @@ entries:
     urls:
     - https://giantswarm.github.io/default-test-catalog/vsphere-csi-driver-3.5.1-r16c0ba6et20261202111207hc03b2bb.tgz
     version: 3.5.1-r16c0ba6et20261202111207hc03b2bb
-generated: "2027-01-02T10:40:16.99320694Z"
+generated: "2027-01-02T10:46:16.148735058Z"
